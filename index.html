@@ -347,8 +347,6 @@ const facts=[
   {img:'photos/12.jpg',kicker:'Оптимизм',title:'Вера в хорошее',text:'Даже в мелочах вы видите повод улыбнуться — и другим становится легче.'},
   {img:'photos/13.jpg',kicker:'Праздник',title:'Создаёте настроение',text:'Вы умеете сделать из обычного вечера праздник — с теплом, светом и заботой о каждом.'},
   {img:'photos/14.jpg',kicker:'Гостеприимство',title:'Всегда накормите',text:'За вашим столом найдётся место, чашка и добрый разговор для каждого, кто придёт.'},
-  {img:null,kicker:'Суперсила',title:'Йога',text:'Умеете собирать всех и всё в гармонию. Спокойствие, гибкость и энергия — ваша фирменная комбинация.'},
-  {img:null,kicker:'Надёжный человек',title:'Домашний врач',text:'К вам всегда можно обратиться. Выслушаете, подскажете, поможете — и сразу становится легче.'}
 ];
 document.getElementById('cardRow').innerHTML=facts.map((f,i)=>`<article class="card" style="animation-delay:${i*.06}s">
   ${f.img?`<div class="photo"><img src="${f.img}" alt="${f.title}" onerror="this.parentElement.classList.add('empty');this.remove()"></div>`:'<div class="photo empty"></div>'}

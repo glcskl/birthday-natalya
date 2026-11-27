@@ -337,9 +337,8 @@ cake.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDe
 const facts=[
   {img:'photos/01.jpg',kicker:'Суперсила',title:'Йога',text:'Умеете собирать всех и всё в гармонию. Спокойствие, гибкость и энергия — ваша фирменная комбинация.'},
   {img:'photos/02.jpg',kicker:'Надёжный человек',title:'Домашний врач',text:'К вам всегда можно обратиться. Выслушаете, подскажете, поможете — и сразу становится легче.'},
-  {img:'photos/03.jpg',kicker:'Факт №3',title:'Скоро добавим',text:'Здесь будет ещё одна хорошая история о вас.'},
-  {img:'photos/04.jpg',kicker:'Факт №4',title:'Скоро добавим',text:'Здесь будет ещё одна хорошая история о вас.'},
-  {img:'photos/05.jpg',kicker:'Факт №5',title:'Скоро добавим',text:'Здесь будет ещё одна хорошая история о вас.'}
+  {img:'photos/03.jpg',kicker:'Умение отдыхать',title:'По-настоящему',text:'Вы умеете восстанавливаться, а не просто менять одну нагрузку на другую. В этом есть редкий талант.'},
+  {img:'photos/04.jpg',kicker:'Чуткость к телу',title:'Слышать себя',text:'Замечаете зажимы, усталость и тихо помогаете телу выдохнуть — без силы и преодоления.'},
 ];
 document.getElementById('cardRow').innerHTML=facts.map((f,i)=>`<article class="card" style="animation-delay:${i*.06}s">
   <div class="photo"><img src="${f.img}" alt="${f.title}" onerror="this.parentElement.classList.add('empty');this.remove()"></div>
